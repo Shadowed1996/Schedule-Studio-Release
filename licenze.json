@@ -1,6 +1,10 @@
 {
   "formato": 1,
-  "pubblicato": "2026-12-05T19:08:38.884Z",
-  "chiavi": {},
-  "firma": "0flv8dc5I2m0GvbyhDW1l5UU8Wl2Vd6n9ya3ZkggfROEYYyq9Hm2X7WUvp2fIw/HsuonnHxv50JqIHStmwEsAg=="
+  "pubblicato": "2026-12-05T19:15:37.423Z",
+  "chiavi": {
+    "4875c249a11e8edec1069770afd1ff00113df26aa42242ec815ccb7745f8ab42": {
+      "scade": null
+    }
+  },
+  "firma": "Ww5Fw9cPcxlA9nFIrbSVs/abNBGpKuphIXnc4VnDLlyatTIj4e1odQq+6zv8sXBSZHcg8+NHAgnC0qJ1RdOmAg=="
 }
