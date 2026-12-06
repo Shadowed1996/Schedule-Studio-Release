@@ -1,8 +1,11 @@
 {
   "formato": 1,
-  "pubblicato": "2026-12-06T12:51:08.631Z",
+  "pubblicato": "2026-12-06T12:55:58.898Z",
   "chiavi": {
     "6c21a4d9bedb78e916ee1ef3e2f82671cab45dd8cdda04383ce1a62864e434cc": {
+      "scade": null
+    },
+    "847c0dffbd6b27bb15da6a5fb1f725da13628780def444fa7414d1428b2afa51": {
       "scade": null
     },
     "e40d605a6828d70cfd07c9773dcf90d690ef345223a6f6017bdb4caff1cd709e": {
@@ -12,5 +15,5 @@
       "scade": null
     }
   },
-  "firma": "8ISWC36o8aS3JIw0/zlNrgAJKcHAOkkGihoVz+x1iUdOKPBz5ulCNjU8FsGZudYYV6UB9W76en0o0g+ReVjaDw=="
+  "firma": "y0Fx0O8S0tjTZEwuQ0ygfuOUAAe429bo0JhZOknFu6RcYhef6ujs8ZRX68qvXDg4g3es8syTF00efbTpD6yDDw=="
 }
